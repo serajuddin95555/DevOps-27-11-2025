@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 suman page is created in team2 branch for 1st time
 
 
@@ -8,3 +9,9 @@ suman page is created in master branch to share with all branches
 =======
 suman page is created for the 1st time
 >>>>>>> 3911dcf (suman page is commited 1st time)
+=======
+suman page is created in team1 branch for 1st time
+
+
+sum page is create in team1 branch for 2nd time
+>>>>>>> 4767c61 (suman page is commited 2nd time in team1 branch)
